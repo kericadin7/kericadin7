@@ -3,6 +3,7 @@
 I'm Adin, a 21-year-old Electrical Engineering and Information Technology student from Bosnia and Herzegovina.
 
 These days I mostly focus on Linux, AI programming, and cybersecurity, and I've recently started learning Python. 
+
 Besides that, I still enjoy frontend development and creative work like video editing and graphic design.
 
 This is a profile where I will upload some of my projects, templates, experiments, and other things I'm currently working on.
